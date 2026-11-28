@@ -32,3 +32,7 @@ As a B.Tech student preparing for software development internships and placement
 
 ## Project Status
 Completed as a beginner HTML practice project. Further improvements will be added as I continue learning frontend development.
+
+## Screenshot
+
+![Job Application Form](form.png)
