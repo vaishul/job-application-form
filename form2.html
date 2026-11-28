@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form>
+    <h2>Job Application</h2>
+
+    <label for="name">Name:</label>
+    <br>
+    <input type="text" id="name" >
+
+    <br>
+    <label for="email">Email:</label>
+    <br>
+    <input type="email" id="email" >
+    <br>
+
+    <label for="phone">Phone:</label>
+    <br>
+    <input type="tel" id="phone" >
+
+    <br>
+
+    <label for="file">Resume:</label>
+    <br>
+    <input type="file" id="file" >
+    <br>
+<br>
+
+    <label for="experience">Experience (years):</label>
+    <br>
+    <input type="number" id="experience"  max="10" min="2" default="0"   placeholder="0">
+
+    <fieldset>
+        <legend>Skills:</legend>
+        <input type="checkbox"  id="html" name= "html"value="Html">
+        <label for="html">Html</label>
+
+        <br>
+       
+        <input type="checkbox"  id="css" name= "css"value="CSS">
+        <label for="css">CSS</label>
+        <br>
+       
+        <input type="checkbox"  id="java" name= "java"value="java">
+        <label for="java">JAVASCRIPT</label>
+
+    </fieldset>
+    <label for="education">Highest Education</label>
+    <br>
+    <select name="high school" id="education">
+        <option value="">high school</option>
+<option value="10th">10th</option>
+<option value="12th">12th</option>
+<option value="graducated">Graduated</option>
+    </select>
+<br>
+<br>
+<fieldset>
+<legend for="time">Avalability:</legend>
+<br>
+    <input type="radio" id="radio1" name="radio">
+    <br>
+    <label for="radio1">Full-time</label>
+<br>
+    <input type="radio" id="radio2"  name="radio">
+    <br>
+    <label for="radio2">part-time</label>
+
+    </fieldset>
+<br>
+<label for="area">Additional Comments :</label>
+<br>
+<textarea name="comments" id="area"></textarea>
+
+<button>register</button>
+ 
+   </form>
+
+</body>
+</html>
