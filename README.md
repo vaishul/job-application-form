@@ -35,4 +35,4 @@ Completed as a beginner HTML practice project. Further improvements will be adde
 
 ## Screenshot
 
-![Job Application Form](form.png)
+![Job Application Form](screenshot.png)
